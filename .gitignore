@@ -1,0 +1,9 @@
+# Vagrant runtime files
+.vagrant/
+
+# Kubeconfig (contains cluster credentials — keep private)
+admin.conf
+
+# OS clutter
+.DS_Store
+Thumbs.db
